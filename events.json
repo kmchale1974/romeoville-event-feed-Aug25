@@ -6,22 +6,28 @@
     "location": "1050 W Romeo Road"
   },
   {
-    "title": "White Oak Library presents Pinochle Club",
-    "date": "December 1, 2026",
-    "time": "09:30 AM - 12:30 PM",
-    "location": "201 W. Normantown Road"
-  },
-  {
     "title": "Village Board Meeting",
     "date": "December 2, 2026",
     "time": "06:00 PM - 08:00 PM",
     "location": "1050 W. Romeo Road"
   },
   {
-    "title": "White Oak Library presents WonderKids: ‘The Stick’",
+    "title": "White Oak Library presents Jigsaw Puzzle Tournament",
+    "date": "December 2, 2026",
+    "time": "06:30 PM - 08:30 PM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "Isle a la Cache Museum presents WonderKids: ‘The Stick’",
     "date": "December 3, 2026",
     "time": "10:00 AM - 11:30 AM",
     "location": "501 E. Romeo Rd."
+  },
+  {
+    "title": "White Oak Library presents Holiday Open House with Santa &amp; Mrs. Claus",
+    "date": "December 3, 2026",
+    "time": "05:00 PM - 07:00 PM",
+    "location": "201 W. Normantown Road"
   },
   {
     "title": "Isle a la Cache Museum presents Festive Flora",
@@ -30,16 +36,28 @@
     "location": "501 E. Romeo Rd."
   },
   {
-    "title": "Winter Wonderland",
+    "title": "White Oak Library presents Budding Builders",
     "date": "December 4, 2026",
-    "time": "05:00 PM - 08:00 PM",
-    "location": "1050 W Romeo Road"
+    "time": "09:30 AM - 11:00 AM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "White Oak Library presents Computer Class: Microsoft Word Basics",
+    "date": "December 4, 2026",
+    "time": "05:00 PM - 06:00 PM",
+    "location": "201 W. Normantown Road"
   },
   {
     "title": "Glow Night",
     "date": "December 4, 2026",
     "time": "05:00 PM - 09:00 PM",
     "location": "630 Townhall Drive"
+  },
+  {
+    "title": "Winter Wonderland",
+    "date": "December 4, 2026",
+    "time": "05:00 PM - 08:00 PM",
+    "location": "1050 W Romeo Road"
   },
   {
     "title": "Jingle Paws Craft Show",
@@ -84,6 +102,12 @@
     "location": "201 W. Normantown Road"
   },
   {
+    "title": "White Oak Library presents Tween Anime Club-Perler Beads",
+    "date": "December 7, 2026",
+    "time": "04:30 PM - 05:30 PM",
+    "location": "201 W. Normantown Road"
+  },
+  {
     "title": "White Oak Library presents Pinochle Club",
     "date": "December 8, 2026",
     "time": "09:30 AM - 12:30 PM",
@@ -108,16 +132,16 @@
     "location": "1050 W. Romeo Rd."
   },
   {
-    "title": "Conservation and Sustainabitity Committee Meeting",
-    "date": "December 9, 2026",
-    "time": "06:00 PM - 07:00 PM",
-    "location": "1050 W. Romeo Rd."
-  },
-  {
     "title": "Opportunity Matters Workshop",
     "date": "December 9, 2026",
     "time": "06:00 PM - 07:00 PM",
     "location": "55 Phelps Ave."
+  },
+  {
+    "title": "Conservation and Sustainabitity Committee Meeting",
+    "date": "December 9, 2026",
+    "time": "06:00 PM - 07:00 PM",
+    "location": "1050 W. Romeo Rd."
   },
   {
     "title": "White Oak Library presents WonderKids: Weekend Edition ‘The Stick’",
@@ -136,5 +160,17 @@
     "date": "December 15, 2026",
     "time": "09:30 AM - 12:30 PM",
     "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "Village Board Meeting",
+    "date": "December 16, 2026",
+    "time": "06:00 PM - 08:00 PM",
+    "location": "1050 W. Romeo Road"
+  },
+  {
+    "title": "Wet &amp; Wacky Wednesday",
+    "date": "December 16, 2026",
+    "time": "06:30 PM - 09:00 PM",
+    "location": "630 Townhall Drive"
   }
 ]
