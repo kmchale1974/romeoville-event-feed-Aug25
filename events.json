@@ -6,10 +6,10 @@
     "location": "1050 W Romeo Road"
   },
   {
-    "title": "White Oak Library presents Budding Builders",
+    "title": "Winter Wonderland",
     "date": "December 4, 2026",
-    "time": "09:30 AM - 11:00 AM",
-    "location": "201 W. Normantown Road"
+    "time": "05:00 PM - 08:00 PM",
+    "location": "1050 W Romeo Road"
   },
   {
     "title": "White Oak Library presents Computer Class: Microsoft Word Basics",
@@ -22,12 +22,6 @@
     "date": "December 4, 2026",
     "time": "05:00 PM - 09:00 PM",
     "location": "630 Townhall Drive"
-  },
-  {
-    "title": "Winter Wonderland",
-    "date": "December 4, 2026",
-    "time": "05:00 PM - 08:00 PM",
-    "location": "1050 W Romeo Road"
   },
   {
     "title": "Jingle Paws Craft Show",
@@ -102,16 +96,16 @@
     "location": "1050 W. Romeo Rd."
   },
   {
-    "title": "Opportunity Matters Workshop",
-    "date": "December 9, 2026",
-    "time": "06:00 PM - 07:00 PM",
-    "location": "55 Phelps Ave."
-  },
-  {
     "title": "Conservation and Sustainabitity Committee Meeting",
     "date": "December 9, 2026",
     "time": "06:00 PM - 07:00 PM",
     "location": "1050 W. Romeo Rd."
+  },
+  {
+    "title": "Opportunity Matters Workshop",
+    "date": "December 9, 2026",
+    "time": "06:00 PM - 07:00 PM",
+    "location": "55 Phelps Ave."
   },
   {
     "title": "White Oak Library presents WonderKids: Weekend Edition ‘The Stick’",
