@@ -6,24 +6,6 @@
     "location": "1050 W Romeo Road"
   },
   {
-    "title": "Isle a la Cache Museum presents WonderKids: ‘The Stick’",
-    "date": "December 3, 2026",
-    "time": "10:00 AM - 11:30 AM",
-    "location": "501 E. Romeo Rd."
-  },
-  {
-    "title": "White Oak Library presents Holiday Open House with Santa &amp; Mrs. Claus",
-    "date": "December 3, 2026",
-    "time": "05:00 PM - 07:00 PM",
-    "location": "201 W. Normantown Road"
-  },
-  {
-    "title": "Isle a la Cache Museum presents Festive Flora",
-    "date": "December 3, 2026",
-    "time": "06:00 PM - 07:30 PM",
-    "location": "501 E. Romeo Rd."
-  },
-  {
     "title": "White Oak Library presents Budding Builders",
     "date": "December 4, 2026",
     "time": "09:30 AM - 11:00 AM",
@@ -120,16 +102,16 @@
     "location": "1050 W. Romeo Rd."
   },
   {
-    "title": "Opportunity Matters Workshop",
-    "date": "December 9, 2026",
-    "time": "06:00 PM - 07:00 PM",
-    "location": "55 Phelps Ave."
-  },
-  {
     "title": "Conservation and Sustainabitity Committee Meeting",
     "date": "December 9, 2026",
     "time": "06:00 PM - 07:00 PM",
     "location": "1050 W. Romeo Rd."
+  },
+  {
+    "title": "Opportunity Matters Workshop",
+    "date": "December 9, 2026",
+    "time": "06:00 PM - 07:00 PM",
+    "location": "55 Phelps Ave."
   },
   {
     "title": "White Oak Library presents WonderKids: Weekend Edition ‘The Stick’",
@@ -166,5 +148,17 @@
     "date": "December 17, 2026",
     "time": "09:30 AM - 10:30 AM",
     "location": "18 Montrose Dr."
+  },
+  {
+    "title": "Blood Drive at Abri Credit Union",
+    "date": "December 18, 2026",
+    "time": "10:00 AM - 01:45 PM",
+    "location": "1350 Renwick Rd."
+  },
+  {
+    "title": "Dive In Movie: Zootopia",
+    "date": "December 18, 2026",
+    "time": "05:00 PM - 11:59 PM",
+    "location": "630 Townhall Drive"
   }
 ]
