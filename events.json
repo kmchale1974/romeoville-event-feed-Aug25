@@ -6,18 +6,6 @@
     "location": "1050 W Romeo Road"
   },
   {
-    "title": "White Oak Library presents ESL Reading &amp; Conversation Group",
-    "date": "December 7, 2026",
-    "time": "11:00 AM - 12:00 PM",
-    "location": "201 W. Normantown Road"
-  },
-  {
-    "title": "White Oak Library presents Tween Anime Club-Perler Beads",
-    "date": "December 7, 2026",
-    "time": "04:30 PM - 05:30 PM",
-    "location": "201 W. Normantown Road"
-  },
-  {
     "title": "White Oak Library presents Pinochle Club",
     "date": "December 8, 2026",
     "time": "09:30 AM - 12:30 PM",
@@ -34,6 +22,12 @@
     "date": "December 8, 2026",
     "time": "06:30 PM - 07:30 PM",
     "location": "1050 W. Romeo Rd."
+  },
+  {
+    "title": "White Oak Library presents Steeped in Stories Book Club: Small Things Like These",
+    "date": "December 8, 2026",
+    "time": "07:00 PM - 08:00 PM",
+    "location": "201 W. Normantown Road"
   },
   {
     "title": "Finance Committee Meeting",
@@ -54,7 +48,19 @@
     "location": "1050 W. Romeo Rd."
   },
   {
-    "title": "White Oak Library presents WonderKids: Weekend Edition ‘The Stick’",
+    "title": "White Oak Library presents Improvised Jane Austen Presents: A Regency Christmas",
+    "date": "December 9, 2026",
+    "time": "07:00 PM - 08:30 PM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "White Oak Library presents Budding Builders",
+    "date": "December 11, 2026",
+    "time": "09:30 AM - 11:30 AM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "Isle a la Cache Museum presents WonderKids: Weekend Edition ‘The Stick’",
     "date": "December 12, 2026",
     "time": "10:00 AM - 11:30 AM",
     "location": "501 E. Romeo Rd."
@@ -63,6 +69,12 @@
     "title": "White Oak Library presents ESL Reading &amp; Conversation Group",
     "date": "December 14, 2026",
     "time": "11:00 AM - 12:00 PM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "White Oak Library presents &quot;Midcentury Christmas&quot; with Presenter Leslie Goddard",
+    "date": "December 14, 2026",
+    "time": "07:00 PM - 08:30 PM",
     "location": "201 W. Normantown Road"
   },
   {
@@ -78,6 +90,12 @@
     "location": "1050 W. Romeo Road"
   },
   {
+    "title": "White Oak Library presents Teen Volunteer Night",
+    "date": "December 16, 2026",
+    "time": "06:00 PM - 08:00 PM",
+    "location": "201 W. Normantown Road"
+  },
+  {
     "title": "Wet &amp; Wacky Wednesday",
     "date": "December 16, 2026",
     "time": "06:30 PM - 09:00 PM",
@@ -88,6 +106,18 @@
     "date": "December 17, 2026",
     "time": "09:30 AM - 10:30 AM",
     "location": "18 Montrose Dr."
+  },
+  {
+    "title": "White Oak Library presents Teen Dungeons &amp; Dragons",
+    "date": "December 17, 2026",
+    "time": "06:00 PM - 08:00 PM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "White Oak Library presents Budding Builders",
+    "date": "December 18, 2026",
+    "time": "09:30 AM - 11:30 AM",
+    "location": "201 W. Normantown Road"
   },
   {
     "title": "Blood Drive at Abri Credit Union",
