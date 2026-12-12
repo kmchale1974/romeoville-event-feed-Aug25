@@ -6,12 +6,6 @@
     "location": "1050 W Romeo Road"
   },
   {
-    "title": "White Oak Library presents Budding Builders",
-    "date": "December 11, 2026",
-    "time": "09:30 AM - 11:30 AM",
-    "location": "201 W. Normantown Road"
-  },
-  {
     "title": "Isle a la Cache Museum presents WonderKids: Weekend Edition ‘The Stick’",
     "date": "December 12, 2026",
     "time": "10:00 AM - 11:30 AM",
@@ -36,16 +30,16 @@
     "location": "201 W. Normantown Road"
   },
   {
-    "title": "Village Board Meeting",
-    "date": "December 16, 2026",
-    "time": "06:00 PM - 08:00 PM",
-    "location": "1050 W. Romeo Road"
-  },
-  {
     "title": "White Oak Library presents Teen Volunteer Night",
     "date": "December 16, 2026",
     "time": "06:00 PM - 08:00 PM",
     "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "Village Board Meeting",
+    "date": "December 16, 2026",
+    "time": "06:00 PM - 08:00 PM",
+    "location": "1050 W. Romeo Road"
   },
   {
     "title": "Wet &amp; Wacky Wednesday",
