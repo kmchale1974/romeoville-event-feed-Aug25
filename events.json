@@ -6,24 +6,6 @@
     "location": "1050 W Romeo Road"
   },
   {
-    "title": "Village Board Meeting",
-    "date": "December 16, 2026",
-    "time": "06:00 PM - 08:00 PM",
-    "location": "1050 W. Romeo Road"
-  },
-  {
-    "title": "White Oak Library presents Teen Volunteer Night",
-    "date": "December 16, 2026",
-    "time": "06:00 PM - 08:00 PM",
-    "location": "201 W. Normantown Road"
-  },
-  {
-    "title": "Wet &amp; Wacky Wednesday",
-    "date": "December 16, 2026",
-    "time": "06:30 PM - 09:00 PM",
-    "location": "630 Townhall Drive"
-  },
-  {
     "title": "Foreign Fire Tax Board Meeting",
     "date": "December 17, 2026",
     "time": "09:30 AM - 10:30 AM",
@@ -136,5 +118,29 @@
     "date": "December 29, 2026",
     "time": "09:30 AM - 12:30 PM",
     "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "Romeoville Aquatic Center - Closed for New Year&#39;s Eve",
+    "date": "December 31, 2026",
+    "time": "06:00 AM - 09:00 PM",
+    "location": "630 Townhall Drive"
+  },
+  {
+    "title": "Blood Drive",
+    "date": "December 31, 2026",
+    "time": "08:00 AM - 01:00 PM",
+    "location": "1293 Windham Parkway"
+  },
+  {
+    "title": "Village Offices Closed - New Year&#39;s",
+    "date": "December 31, 2026",
+    "time": "08:00 AM - 04:00 PM",
+    "location": "TBA"
+  },
+  {
+    "title": "Romeoville Recreation Center - Closed for New Year&#39;s Eve",
+    "date": "December 31, 2026",
+    "time": "09:00 AM - 09:00 PM",
+    "location": "900 West Romeo Road"
   }
 ]
