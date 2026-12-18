@@ -6,12 +6,6 @@
     "location": "1050 W Romeo Road"
   },
   {
-    "title": "White Oak Library presents Teen Dungeons &amp; Dragons",
-    "date": "December 17, 2026",
-    "time": "06:00 PM - 08:00 PM",
-    "location": "201 W. Normantown Road"
-  },
-  {
     "title": "White Oak Library presents Budding Builders",
     "date": "December 18, 2026",
     "time": "09:30 AM - 11:30 AM",
@@ -120,20 +114,38 @@
     "location": "630 Townhall Drive"
   },
   {
-    "title": "Blood Drive",
-    "date": "December 31, 2026",
-    "time": "08:00 AM - 01:00 PM",
-    "location": "1293 Windham Parkway"
-  },
-  {
     "title": "Village Offices Closed - New Year&#39;s",
     "date": "December 31, 2026",
     "time": "08:00 AM - 04:00 PM",
     "location": "TBA"
   },
   {
+    "title": "Blood Drive",
+    "date": "December 31, 2026",
+    "time": "08:00 AM - 01:00 PM",
+    "location": "1293 Windham Parkway"
+  },
+  {
     "title": "Romeoville Recreation Center - Closed for New Year&#39;s Eve",
     "date": "December 31, 2026",
+    "time": "09:00 AM - 09:00 PM",
+    "location": "900 West Romeo Road"
+  },
+  {
+    "title": "Romeoville Aquatic Center - Closed for New Year&#39;s Day",
+    "date": "January 1, 2027",
+    "time": "06:00 AM - 09:00 PM",
+    "location": "630 Townhall Drive"
+  },
+  {
+    "title": "Village Offices Closed - New Year&#39;s",
+    "date": "January 1, 2027",
+    "time": "08:00 AM - 04:00 PM",
+    "location": "TBA"
+  },
+  {
+    "title": "Romeoville Recreation Center - Closed for New Year&#39;s Day",
+    "date": "January 1, 2027",
     "time": "09:00 AM - 09:00 PM",
     "location": "900 West Romeo Road"
   }
