@@ -66,16 +66,16 @@
     "location": "630 Townhall Drive"
   },
   {
-    "title": "Blood Drive",
-    "date": "December 31, 2026",
-    "time": "08:00 AM - 01:00 PM",
-    "location": "1293 Windham Parkway"
-  },
-  {
     "title": "Village Offices Closed - New Year&#39;s",
     "date": "December 31, 2026",
     "time": "08:00 AM - 04:00 PM",
     "location": "TBA"
+  },
+  {
+    "title": "Blood Drive",
+    "date": "December 31, 2026",
+    "time": "08:00 AM - 01:00 PM",
+    "location": "1293 Windham Parkway"
   },
   {
     "title": "Romeoville Recreation Center - Closed for New Year&#39;s Eve",
@@ -142,5 +142,17 @@
     "date": "January 5, 2027",
     "time": "04:30 PM - 05:30 PM",
     "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "Young Leaders Advisory Council Meeting",
+    "date": "January 6, 2027",
+    "time": "03:30 PM - 04:30 PM",
+    "location": "1050 W. Romeo Rd."
+  },
+  {
+    "title": "Village Board Meeting",
+    "date": "January 6, 2027",
+    "time": "06:00 PM - 08:00 PM",
+    "location": "1050 W. Romeo Road"
   }
 ]
