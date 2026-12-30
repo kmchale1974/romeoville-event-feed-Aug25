@@ -12,16 +12,16 @@
     "location": "630 Townhall Drive"
   },
   {
-    "title": "Village Offices Closed - New Year&#39;s",
-    "date": "December 31, 2026",
-    "time": "08:00 AM - 04:00 PM",
-    "location": "TBA"
-  },
-  {
     "title": "Blood Drive",
     "date": "December 31, 2026",
     "time": "08:00 AM - 01:00 PM",
     "location": "1293 Windham Parkway"
+  },
+  {
+    "title": "Village Offices Closed - New Year&#39;s",
+    "date": "December 31, 2026",
+    "time": "08:00 AM - 04:00 PM",
+    "location": "TBA"
   },
   {
     "title": "Romeoville Recreation Center - Closed for New Year&#39;s Eve",
@@ -195,6 +195,42 @@
     "title": "White Oak Library presents Steeped in Stories Book Club: Remarkably Bright Creatures",
     "date": "January 12, 2027",
     "time": "07:00 PM - 08:00 PM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "Isle a la Cache Museum presents 100 Birds: Birds &amp; Beans",
+    "date": "January 13, 2027",
+    "time": "08:30 AM - 09:30 AM",
+    "location": "501 E. Romeo Rd."
+  },
+  {
+    "title": "Not-for-Profit Advisory Committee Meeting",
+    "date": "January 13, 2027",
+    "time": "11:00 AM - 12:00 PM",
+    "location": "1050 W. Romeo Rd."
+  },
+  {
+    "title": "Finance Committee Meeting",
+    "date": "January 13, 2027",
+    "time": "04:00 PM - 05:00 PM",
+    "location": "1050 W. Romeo Rd."
+  },
+  {
+    "title": "White Oak Library presents Aspiring Artists-Jackson Pollock",
+    "date": "January 13, 2027",
+    "time": "04:30 PM - 05:30 PM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "Conservation and Sustainabitity Committee Meeting",
+    "date": "January 13, 2027",
+    "time": "06:00 PM - 07:00 PM",
+    "location": "1050 W. Romeo Rd."
+  },
+  {
+    "title": "White Oak Library presents Teen Craft: Scrapbooking",
+    "date": "January 13, 2027",
+    "time": "06:30 PM - 08:00 PM",
     "location": "201 W. Normantown Road"
   }
 ]
