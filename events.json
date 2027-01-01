@@ -6,24 +6,6 @@
     "location": "1050 W Romeo Road"
   },
   {
-    "title": "Romeoville Aquatic Center - Closed for New Year&#39;s Eve",
-    "date": "December 31, 2026",
-    "time": "06:00 AM - 09:00 PM",
-    "location": "630 Townhall Drive"
-  },
-  {
-    "title": "Romeoville Recreation Center - Closed for New Year&#39;s Eve",
-    "date": "December 31, 2026",
-    "time": "09:00 AM - 09:00 PM",
-    "location": "900 West Romeo Road"
-  },
-  {
-    "title": "Romeoville Athletic &amp; Event Center - Closed for New Year&#39;s Eve",
-    "date": "December 31, 2026",
-    "time": "09:00 AM - 11:00 PM",
-    "location": "55 Phelps Ave."
-  },
-  {
     "title": "Romeoville Aquatic Center - Closed for New Year&#39;s Day",
     "date": "January 1, 2027",
     "time": "06:00 AM - 09:00 PM",
@@ -243,6 +225,18 @@
     "title": "White Oak Library presents Movie Night: Oscar Winner &quot;My Octopus Teacher&quot; (Must be 21+)",
     "date": "January 14, 2027",
     "time": "06:30 PM - 08:00 PM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "White Oak Library presents Budding Builders",
+    "date": "January 15, 2027",
+    "time": "09:30 AM - 11:30 AM",
+    "location": "201 W. Normantown Road"
+  },
+  {
+    "title": "White Oak Library presents Test Kitchen",
+    "date": "January 15, 2027",
+    "time": "04:30 PM - 05:30 PM",
     "location": "201 W. Normantown Road"
   }
 ]
